@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><title>For You</title>
+<style>
+body{background:#ffe6ee;text-align:center;font-family:Arial;padding:50px}
+h1{color:#e91e63;font-size:40px}
+button{padding:15px 30px;font-size:20px;border:none;border-radius:20px;cursor:pointer;margin:10px}
+#yes{background:#e91e63;color:white}
+#no{background:white;position:absolute}
+</style>
+</head>
+<body>
+<h1>Hello My Everyday Person</h1>
+<p style="font-size:22px;">You said you like pasta.<br>So will you let me be the one to cook pasta for you?</p>
+<h2>Will you be my girlfriend?</h2>
+<button id="yes" onclick="sheSaidYes()">YES</button>
+<button id="no" onmouseover="this.style.left=Math.random()*80+'%';this.style.top=Math.random()*80+'%'">NO</button>
+<p>From Kelvin</p>
+
+<script>
+const MY_WHATSAPP = "2348163893071";
+
+function sheSaidYes(){
+  document.body.innerHTML = "<h1>YES! Thank You So Much</h1><p style='font-size:24px'>This is the best day ever. Sending your answer to Kelvin...</p><p>Opening WhatsApp...</p>";
+  setTimeout(()=>{
+    window.location.href = "https://wa.me/"+MY_WHATSAPP+"?text="+encodeURIComponent("YES I will be your girlfriend! You are my everyday person");
+  }, 1500);
+}
+</script>
+</body>
+</html>
